@@ -2,6 +2,7 @@ plugins {
     id 'application'
     id 'war'
     id 'org.gretty' version '4.+'
+    id 'com.diffplug.spotless' version '8.0.0'
 }
 
 repositories {
@@ -46,4 +47,15 @@ gretty {
     jvmArgs = [
         "-agentlib:jdwp=transport=dt_socket,server=y,suspend=n"
     ]
+}
+
+spotless {
+    java {
+        importOrder()
+        googleJavaFormat().aosp()
+        removeUnusedImports()
+        trimTrailingWhitespace()
+        endWithNewline()
+        leadingTabsToSpaces(4)
+    }
 }
