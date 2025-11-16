@@ -34,7 +34,7 @@ tasks.named('test') {
 }
 
 tasks.named('war') {
-    archiveFileName = 'helloworld.war'
+    archiveFileName = 'todos.war'
 }
 
 ext {
