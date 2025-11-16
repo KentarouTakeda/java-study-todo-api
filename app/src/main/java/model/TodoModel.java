@@ -2,7 +2,7 @@ package model;
 
 import java.util.UUID;
 
-public final class TodoModel {
+public final class TodoModel implements Model {
     public final String id;
 
     public final String title;
